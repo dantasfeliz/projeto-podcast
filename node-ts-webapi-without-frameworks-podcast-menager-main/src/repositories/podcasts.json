@@ -1,0 +1,50 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "MANO BROWN - Podpah #341",
+    "videoId": "rf7Ndd8at8s",
+    "categories": ["música", "cultura"]
+  },
+  {
+    "podcastName": "inteligencia-ltda",
+    "episode": "SERGIO SACANI [SPACE TODAY]",
+    "videoId": "WvO-j_L2fA0",
+    "categories": ["ciência", "educação", "astronomia"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "RONALDINHO GAÚCHO",
+    "videoId": "6v_7-Vf1xW4",
+    "categories": ["esporte", "futebol"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "FERNANDA MONTENEGRO",
+    "videoId": "8yvU6BgeM2M",
+    "categories": ["arte", "cinema"]
+  }
+]
